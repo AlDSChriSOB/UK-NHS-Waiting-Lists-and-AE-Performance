@@ -1,0 +1,3 @@
+Origin,Target,Horizon months,Method,Forecast,Lower,Upper
+2026-09,2026-10,1,drift12,7374842,7305603,7444082
+2026-09,2026-12,3,drift12,7372795,7154942,7590649

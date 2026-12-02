@@ -1,0 +1,46 @@
+{
+  "metrics": [
+    {
+      "horizon_months": 1,
+      "selected_using_2022_2024": "drift12",
+      "holdout_targets": 21,
+      "holdout_mae": {
+        "last": 37322,
+        "seasonal": 159896,
+        "drift12": 37620
+      },
+      "holdout_band_coverage": 0.81,
+      "validation_abs_error_radius": 69240
+    },
+    {
+      "horizon_months": 3,
+      "selected_using_2022_2024": "drift12",
+      "holdout_targets": 21,
+      "holdout_mae": {
+        "last": 77438,
+        "seasonal": 159896,
+        "drift12": 76812
+      },
+      "holdout_band_coverage": 0.952,
+      "validation_abs_error_radius": 217854
+    }
+  ],
+  "source_responses": [
+    {
+      "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
+      "sha256": "bbec03105147ca1655257686bcd559bbdcb636ff1df320143eb610bbb732a7b5",
+      "bytes": 143032
+    },
+    {
+      "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Incomplete-Provider-Sep26-XLSX-9M-ojyW5x.xlsx",
+      "sha256": "fa1ad23e8bbd784e83f74839ab3e9fe78b4a2175ea6d4c67ca2287a0902ed73e",
+      "bytes": 10063762
+    },
+    {
+      "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/September-2026-CSV-Re72Eh.csv",
+      "sha256": "05c1863cba4249e38a8a0e0cb265ccbd8a3174b91c1d201a5788cde61b7d614c",
+      "bytes": 28797
+    }
+  ],
+  "limits": "England only. RTT pathways are not unique people. September 2026 provider join by ODS organisation code, restricted to trust codes and Type 1 unbooked A&E. No causal bottleneck attribution. Forecasts are conditional on a revised historical source vintage, not real-time publication-time forecasts. Models selected from 2022–2024 error for each horizon and evaluated on 2025–September 2026 targets. An 80% historical residual band is an empirical baseline, not guaranteed coverage."
+}
